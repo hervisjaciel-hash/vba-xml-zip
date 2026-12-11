@@ -12,7 +12,7 @@ Proyecto en VBA que crea archivos XML y los comprime an ZIP.
 - Comprime los archivos generados a un ZIP listo para importar
 - Crea un ejecutable que, mediante WinRAR, añade un comentario a los ZIP
 - Crea copias de seguridad del libro y de los modelos (estos últimos en archivos TXT)
-- Al abrir el libro, crea automaticamente las carpetas donde se guardan los XML, ZIP y TXT
+- Al abrir el libro, crea automáticamente las carpetas donde se guardan los XML, ZIP y TXT
 
 ## Ejemplo de automatización
 
@@ -32,7 +32,7 @@ Este proyecto **no es una herramienta genérica**. Fue diseñado para un caso co
 - Microsoft XML v6.0
 - Microsoft Excel 16.0 Object Library
 - Habilitar Macros
-- WinRAR instalado (lo usa el ejecutable que comenta lis ZIP)
+- WinRAR instalado (lo usa el ejecutable que comenta los ZIP)
 - Libro de Excel con los modelos Originales(no incluido en este repositorio).
 
 ## Estructura del Proyecto
@@ -56,9 +56,9 @@ Este proyecto **no es una herramienta genérica**. Fue diseñado para un caso co
 
 ## Uso
 
-1. Abre el libro de Excel, las carpetas de salida se crean automaticamente.
+1. Abre el libro de Excel, las carpetas de salida se crean automáticamente.
 2. Competa los datos en las hojas del libro.
-3. Preciona el botón  con nombre Generar XML y después el de Comprimir Archivo para que se genere el XML, se comprima y se le agrege el comentario.
+3. Preciona el botón  con nombre Generar XML y después el de Comprimir Archivo para que se genere el XML, se comprima y se le agregue el comentario.
 4. Importa el ZIP en la aplicación destino.
 
 ## Historial de versiones
