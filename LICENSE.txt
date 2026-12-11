@@ -1,0 +1,5 @@
+Copyright (c) 2026 jaciel Jorge Hervis Gil. Todos los derechos reservados.
+
+Este software es propietario. No se permite usar, copiar, modificar, fucionar, publicar, distribuir ni sublicenciar este software, total o parcialmente, sin autorización previa y por escrito del titular de los derechos.
+
+Este software se proporciona "tal cual", sin garantia de ningun tipo.
