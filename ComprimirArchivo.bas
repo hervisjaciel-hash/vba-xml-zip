@@ -1,10 +1,10 @@
 Attribute VB_Name = "ComprimirArchivo"
 '==================================================================================================================
 'Proyecto:       vba-xml-zip
-'M骴ulo:         ComprimirArchivo
-'Descripci髇:    Comprime archivos en la ruta especificada a .zip
+'M贸dulo:         ComprimirArchivo
+'Descripci贸n:    Comprime archivos en la ruta especificada a .zip
 'Autor:          Jaciel Jorge Hervis Gil
-'Versi髇:        1.0.0
+'Versi贸n:        2.0.0
 'Fecha:          10/12/2026
 'Copyright:      (c) 2026 Jaciel Hervis. Todos los derechos reservados
 '==================================================================================================================
@@ -44,7 +44,7 @@ Sub ComprimeArchivos()
         MsgBox "La tabla no puede tener filas en blanco", vbCritical, "ALERTA"
     End If
    
-    'Validar si hay errores en el proceso de conpreci髇 del archivo
+    'Validar si hay errores en el proceso de conpreci贸n del archivo
     If resultado = 0 Then
         MsgBox "Archivo comprimido correctamente", vbInformation
     Else
