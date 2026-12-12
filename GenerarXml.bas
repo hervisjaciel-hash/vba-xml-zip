@@ -1,10 +1,10 @@
 Attribute VB_Name = "GenerarXml"
 '==================================================================================================================
 'Proyecto:       vba-xml-zip
-'Módulo:         GenerarXML
-'Descripción:    Crea archivos xml por medio del objeto FileSystemObject
+'MÃ³dulo:         GenerarXML
+'DescripciÃ³n:    Crea archivos xml por medio del objeto FileSystemObject
 'Autor:          Jaciel Jorge Hervis Gil
-'Versión:        1.0.0
+'VersiÃ³n:        2.0.0
 'Fecha:          10/12/2026
 'Copyright:      (c) 2026 Jaciel Hervis. Todos los derechos reservados
 'Licencia:
