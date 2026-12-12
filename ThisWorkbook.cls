@@ -8,11 +8,14 @@ Attribute VB_Creatable = False
 Attribute VB_PredeclaredId = True
 Attribute VB_Exposed = True
 'Proyecto:       vba-xml-zip
-'Descripción:    Crea Crea las carpetas donde se van a crear todos los archivos los xml, zip, bat y txt
+'Descripción:    Crea las carpetas donde se van a crear todos los archivos los xml, zip, bat y txt
 'Autor:          Jaciel Jorge Hervis Gil
 'Versión:        1.0.0
 'Fecha:          10/12/2026
 'Copyright:      (c) 2026 Jaciel Hervis. Todos los derechos reservados
+'Licencia:       Propietaria - Todos los derechos reservados
+'======================================================================================================
+
 
 Private Sub Workbook_Open()
 '    Dim objCreaCarpetas As FileSystemObject
@@ -67,6 +70,8 @@ Private Sub Workbook_Open()
         End With
         MsgBox "Se a creado el archivo de texto " & "Comentario.txt", vbInformation
     End If
+      Application.Visible = False
+      uf_panel_control.Show
       
       Set objCreaArchivoTXT = Nothing
       Set objCreaCarpetas = Nothing
