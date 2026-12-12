@@ -2,7 +2,7 @@
 
 Proyecto en VBA que crea archivos XML y los comprime an ZIP.
 
-**Versión:** 1.0.0
+**Versión:** 2.0.0
 **Autor:** Jaciel Jorge Hervis Gil
 **Licencia:** Propietaria, todos los derechos reservados
 
@@ -13,6 +13,10 @@ Proyecto en VBA que crea archivos XML y los comprime an ZIP.
 - Crea un ejecutable que, mediante WinRAR, añade un comentario a los ZIP
 - Crea copias de seguridad del libro y de los modelos (estos últimos en archivos TXT)
 - Al abrir el libro, crea automáticamente las carpetas donde se guardan los XML, ZIP y TXT
+- Incluye un formulario que se abre al iniciar el libro y permite seleccionar el archivo de origen
+- Recorre las hojas del archivo de origen y copia su información al libro de destino, que genera los XML
+- Carga los datos de la hoja de portada del libro en el formulario
+- Ya no es necesario trabajar directamente en las hojas de cálculo
 
 ## Ejemplo de automatización
 
@@ -44,6 +48,7 @@ Este proyecto **no es una herramienta genérica**. Fue diseñado para un caso co
 | `ComprimirArchivo.bas` | Comprime archivos a ZIP |
 | `CrearEjecutable.bas` | Crea el archivo ejecutable que añade el comentario al archivo ZIP con WinRAR |
 | `DatosConfigMesAnterior.bas` | Copias de seguridad de los modelos (TXT) y del libro |
+| `uf_panel_control.frm` / `.frx`| Formulario de carga del archivo de origen |
 
 
 ## Instalación
@@ -63,6 +68,7 @@ Este proyecto **no es una herramienta genérica**. Fue diseñado para un caso co
 
 ## Historial de versiones
 
+-**2.0.0**; nuevo formulario de carga; importa los datos desde el archivo de origen y ya no se editan las hojas directamente
 - **1.0.0**; versión inicial
 
 ## Licencia
