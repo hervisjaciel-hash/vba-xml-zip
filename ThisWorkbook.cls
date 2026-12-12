@@ -8,9 +8,9 @@ Attribute VB_Creatable = False
 Attribute VB_PredeclaredId = True
 Attribute VB_Exposed = True
 'Proyecto:       vba-xml-zip
-'Descripción:    Crea las carpetas donde se van a crear todos los archivos los xml, zip, bat y txt
+'DescripciÃ³n:    Crea las carpetas donde se van a crear todos los archivos los xml, zip, bat y txt
 'Autor:          Jaciel Jorge Hervis Gil
-'Versión:        1.0.0
+'VersiÃ³n:        2.0.0
 'Fecha:          10/12/2026
 'Copyright:      (c) 2026 Jaciel Hervis. Todos los derechos reservados
 'Licencia:       Propietaria - Todos los derechos reservados
