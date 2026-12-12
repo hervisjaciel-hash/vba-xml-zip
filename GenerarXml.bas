@@ -17,7 +17,7 @@ Attribute VB_Name = "GenerarXml"
 
 Option Explicit
 
-Public Const APP_VERSION As String = "1.0.0"
+Public Const APP_VERSION As String = "2.0.0"
 Public Const APP_AUTOR As String = "Jaciel Jorge Hervis Gil"
 
 Sub CreaArchivosXML()
