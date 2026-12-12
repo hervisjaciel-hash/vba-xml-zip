@@ -15,10 +15,10 @@ Attribute VB_PredeclaredId = True
 Attribute VB_Exposed = False
 '==================================================================================================================
 'Proyecto:       vba-xml-zip
-'Módulo:         CrearEjecutable
-'Descripción:    Crea el archivo ejecutable que pone el comentario al archivo .zip mediante WinRAR
+'MÃ³dulo:         CrearEjecutable
+'DescripciÃ³n:    Crea el archivo ejecutable que pone el comentario al archivo .zip mediante WinRAR
 'Autor:          Jaciel Jorge Hervis Gil
-'Versión:        1.0.0
+'VersiÃ³n:        2.0.0
 'Fecha:          10/12/2026
 'Copyright:      (c) 2026 Jaciel Hervis. Todos los derechos reservados
 'Licencia:       Propietaria - Todos los derechos reservados
