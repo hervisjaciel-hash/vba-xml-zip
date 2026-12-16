@@ -2,7 +2,7 @@
 
 Proyecto en VBA que crea archivos XML y los comprime an ZIP.
 
-**Versión:** 2.0.0
+**Versión:** 2.1.0
 **Autor:** Jaciel Jorge Hervis Gil
 **Licencia:** Propietaria, todos los derechos reservados
 
@@ -49,7 +49,7 @@ Este proyecto **no es una herramienta genérica**. Fue diseñado para un caso co
 | `CrearEjecutable.bas` | Crea el archivo ejecutable que añade el comentario al archivo ZIP con WinRAR |
 | `DatosConfigMesAnterior.bas` | Copias de seguridad de los modelos (TXT) y del libro |
 | `uf_panel_control.frm` / `.frx`| Formulario de carga del archivo de origen |
-
+| `mcCreaPieDeFolmulario.cls` | Módulo de clase para crear un pie de folmulario, para más estilo |
 
 ## Instalación
 
@@ -68,6 +68,7 @@ Este proyecto **no es una herramienta genérica**. Fue diseñado para un caso co
 
 ## Historial de versiones
 
+-**2.1.0**; nuevo módulo de clase para crear un pie de folmulario para dar más estilo
 -**2.0.0**; nuevo formulario de carga; importa los datos desde el archivo de origen y ya no se editan las hojas directamente
 - **1.0.0**; versión inicial
 
