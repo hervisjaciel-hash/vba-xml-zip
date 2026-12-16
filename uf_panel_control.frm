@@ -1,7 +1,7 @@
 VERSION 5.00
 Begin {C62A69F0-16DC-11CE-9E98-00AA00574A4F} uf_panel_control 
    Caption         =   "PANEL DE CONTROL"
-   ClientHeight    =   13140
+   ClientHeight    =   12930
    ClientLeft      =   120
    ClientTop       =   465
    ClientWidth     =   14385
@@ -13,12 +13,13 @@ Attribute VB_GlobalNameSpace = False
 Attribute VB_Creatable = False
 Attribute VB_PredeclaredId = True
 Attribute VB_Exposed = False
+
 '==================================================================================================================
 'Proyecto:       vba-xml-zip
-'MÃ³dulo:         CrearEjecutable
-'DescripciÃ³n:    Crea el archivo ejecutable que pone el comentario al archivo .zip mediante WinRAR
+'Módulo:         CrearEjecutable
+'Descripción:    Crea el archivo ejecutable que pone el comentario al archivo .zip mediante WinRAR
 'Autor:          Jaciel Jorge Hervis Gil
-'VersiÃ³n:        2.0.0
+'Versión:        1.0.0
 'Fecha:          10/12/2026
 'Copyright:      (c) 2026 Jaciel Hervis. Todos los derechos reservados
 'Licencia:       Propietaria - Todos los derechos reservados
@@ -35,13 +36,14 @@ Dim wsOrigen As Worksheet
 Dim wbEsteLibro As Workbook
 Dim wsDestino As Worksheet
 Dim contador As Long
-
+Dim objPieFormulario As mcCreaPieDeFolmulario
 
 
 Private Sub UserForm_Initialize()
     Set objTblDatos = Hoja1.ListObjects("tblDatos")
     Set objTblDatosEncavezado = Hoja2.ListObjects("tbl_datos_generales")
     Set wbEsteLibro = ThisWorkbook
+    Set objPieFormulario = New mcCreaPieDeFolmulario
     
     'Carga el combo box con los nombres de los modelos
     With Me
@@ -50,6 +52,17 @@ Private Sub UserForm_Initialize()
                 .AddItem objTblDatos.DataBodyRange(i, 1).Value
             Next i
         End With
+    End With
+    
+    With objPieFormulario
+        .ColorTextoPieDeFolmulario = VBA.ColorConstants.vbBlack
+        .FondoPieDeFolmulario = &HE0E0E0
+        .LongTopeEtiketa = Me.InsideHeight - 30
+        .LongLargoEtiketa = Me.InsideWidth
+        .LongAnchoEtiketa = 30
+        .LongIzquierdaEtiketa = 0
+        .MensajeCaptionEtiketa = VBA.Now
+        .CreaPieDeFolmulario uf_panel_control
     End With
 End Sub
 
