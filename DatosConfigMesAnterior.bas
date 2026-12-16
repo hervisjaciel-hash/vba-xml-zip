@@ -4,7 +4,7 @@ Attribute VB_Name = "DatosConfigMesAnterior"
 'Módulo:         DatosConfigMesAnterior
 'Descripción:    Crea los archivos .txt para guardar los datos como backup y crea una copia del archivo .xlsm
 'Autor:          Jaciel Jorge Hervis Gil
-'Versión:        2.0.0
+'Versión:        2.1.0
 'Fecha:          10/12/2026
 'Copyright:      (c) 2026 Jaciel Hervis. Todos los derechos reservados
 '==================================================================================================================
