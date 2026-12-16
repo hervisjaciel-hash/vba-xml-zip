@@ -16,7 +16,7 @@ Option Explicit
 'Descripci�n:    Crea el archivo ejecutable que pone el co>
 'Autor:          Jaciel Jorge Hervis Gil
 'Versi�n:        2.1.0
-'Fecha:          10/12/2026
+'Fecha:          15/12/2026
 'Copyright:      (c) 2026 Jaciel Hervis. Todos los derecho>
 'Licencia:       Propietaria - Todos los derechos reservad>
 '=========================================================
