@@ -68,8 +68,8 @@ Este proyecto **no es una herramienta genérica**. Fue diseñado para un caso co
 
 ## Historial de versiones
 
--**2.1.0**; nuevo módulo de clase para crear un pie de folmulario para dar más estilo
--**2.0.0**; nuevo formulario de carga; importa los datos desde el archivo de origen y ya no se editan las hojas directamente
+- **2.1.0**; nuevo módulo de clase para crear un pie de folmulario para dar más estilo
+- **2.0.0**; nuevo formulario de carga; importa los datos desde el archivo de origen y ya no se editan las hojas directamente
 - **1.0.0**; versión inicial
 
 ## Licencia
