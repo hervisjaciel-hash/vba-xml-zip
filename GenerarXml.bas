@@ -4,7 +4,7 @@ Attribute VB_Name = "GenerarXml"
 'Módulo:         GenerarXML
 'Descripción:    Crea archivos xml por medio del objeto FileSystemObject
 'Autor:          Jaciel Jorge Hervis Gil
-'Versión:        2.0.0
+'Versión:        2.1.0
 'Fecha:          10/12/2026
 'Copyright:      (c) 2026 Jaciel Hervis. Todos los derechos reservados
 'Licencia:
@@ -12,12 +12,13 @@ Attribute VB_Name = "GenerarXml"
 '==================================================================================================================
 
 'Historial:
-'   1.0.0 (10/12/2026
+'   2.0.0 (11/12/2026)
+'   1.0.0 (10/12/2026)
 
 
 Option Explicit
 
-Public Const APP_VERSION As String = "2.0.0"
+Public Const APP_VERSION As String = "2.1.0"
 Public Const APP_AUTOR As String = "Jaciel Jorge Hervis Gil"
 
 Sub CreaArchivosXML()
