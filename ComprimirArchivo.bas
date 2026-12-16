@@ -4,7 +4,7 @@ Attribute VB_Name = "ComprimirArchivo"
 'Módulo:         ComprimirArchivo
 'Descripción:    Comprime archivos en la ruta especificada a .zip
 'Autor:          Jaciel Jorge Hervis Gil
-'Versión:        2.0.0
+'Versión:        2.1.0
 'Fecha:          10/12/2026
 'Copyright:      (c) 2026 Jaciel Hervis. Todos los derechos reservados
 '==================================================================================================================
